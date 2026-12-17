@@ -1,6 +1,6 @@
 # 👨‍💻 About me:
 - 👋 Hi, I’m Daniele D'Alonzo.
-- ‍🎓 IT and software engineering student.
+- ‍🎓 MSc in computer science an AI
 - 👀 Love making life easier coding.
 
 from Rome, Italy 🇮🇹
